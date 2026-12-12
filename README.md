@@ -84,6 +84,16 @@
 
 ## التثبيت
 
+### Homebrew
+
+<div dir="ltr">
+
+```sh
+brew install --cask isltanx/tap/baddel
+```
+
+</div>
+
 ### من ملف DMG
 
 1. نزّل ملف `Baddel_…_universal.dmg` من [صفحة الإصدارات](https://github.com/iSltanX/Baddel/releases/latest).
