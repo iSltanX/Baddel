@@ -80,6 +80,12 @@ On **Arabic‑PC**, the <kbd>B</kbd> key types two characters together: «لا»
 
 ## Install
 
+### Homebrew
+
+```sh
+brew install --cask isltanx/tap/baddel
+```
+
 ### From the DMG
 
 1. Download `Baddel_<version>_universal.dmg` from the [releases page](https://github.com/iSltanX/Baddel/releases/latest).
